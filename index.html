@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F8F3EB" />
+  <title>فرحة أم — حكاية عائشة</title>
+  <meta name="description" content="دعوة خاصة من أم هاشم لمشاركتها فرحة زفاف ابنتها عائشة يوسف — يوم الجمعة ٢٣ رجب ١٤٤٨ هـ" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="فرحة أم — دعوة خاصة من أم هاشم" />
+  <meta property="og:description" content="بكل الحب، أدعوكِ لمشاركتي فرحة زفاف ابنتي عائشة — الجمعة ٢٣ رجب ١٤٤٨ هـ الموافق ١ يناير ٢٠٢٧ م" />
+  <meta property="og:image" content="./social/og-envelope.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="preload" href="./assets/envelopes/door-left.webp" as="image" />
+  <link rel="preload" href="./assets/envelopes/door-right.webp" as="image" />
+  <link rel="preload" href="./assets/fonts/ArefRuqaa-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/Amiri-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="./assets/main-B3qHFEN5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-CRrjdaZP.css">
+</head>
+<body class="is-locked">
+  <a class="skip-link" href="#details">الانتقال إلى تفاصيل الدعوة</a>
+
+  <!-- ============================== FILM ============================== -->
+  <section id="film" class="film" aria-label="الحكاية المصوّرة: فرحة أم">
+    <div class="film__bg" aria-hidden="true"></div>
+    <div class="film__frame" aria-hidden="true"><div id="stage-root"></div></div>
+
+    <div class="gate" id="gate">
+      <button class="gate__ribbon" id="open-sound" aria-label="اضغطي لفتح الدعوة مع الصوت"></button>
+      <div class="gate__actions">
+        <button class="btn btn--gold" id="open-sound-btn"><span>اضغطي لفتح الدعوة</span></button>
+        <button class="btn btn--ghost" id="open-silent">فتح بدون صوت</button>
+      </div>
+    </div>
+
+    <div class="film__ui" id="film-ui" hidden>
+      <button class="chip" id="sound-toggle" aria-pressed="true"><span class="chip__icon" aria-hidden="true"></span><span class="chip__label">كتم الصوت</span></button>
+      <button class="chip chip--quiet" id="skip">تخطّي المقدمة</button>
+    </div>
+    <div class="loader" id="loader" hidden aria-live="polite"><span class="loader__bloom" aria-hidden="true"></span><span>لحظات وتتفتّح الحكاية…</span></div>
+  </section>
+
+  <!-- ============================== DETAILS ============================== -->
+  <main id="details" class="details" tabindex="-1">
+
+    <section class="sec sec--welcome" id="welcome">
+      <img class="deco deco--tl tap-bloom" src="./assets/flowers/cluster-corner-a.webp" alt="" />
+      <img class="deco deco--tr tap-bloom" src="./assets/flowers/cluster-corner-b.webp" alt="" />
+      <p class="kicker">أهلًا وسهلًا</p>
+      <h1 class="display">فرحة أم</h1>
+      <p class="sub">حكاية عائشة</p>
+      <p class="lead">بكنّ تكتمل الفرحة، وبدعواتكنّ يزدان الطريق</p>
+      <div class="divider" aria-hidden="true"><img src="./assets/flowers/jasmine-star-1.webp" alt="" /></div>
+    </section>
+
+    <section class="sec sec--portrait" id="portrait" aria-label="رسم الأم وابنتها">
+      <div class="portrait">
+        <img class="portrait__arch" src="./assets/architecture/arch.webp" alt="" />
+        <div class="portrait__figures" id="portrait-figures" role="img" aria-label="رسم مائي لأم هاشم تحتضن ابنتها العروس عائشة"></div>
+        <img class="portrait__fl portrait__fl--l tap-bloom" src="./assets/flowers/cluster-corner-c.webp" alt="" />
+        <img class="portrait__fl portrait__fl--r tap-bloom" src="./assets/flowers/cluster-corner-c.webp" alt="" />
+      </div>
+      <p class="caption-line">«كانت طفلتي الصغيرة… واليوم أشوفها قدّامي عروسة»<span class="caption-by">— من رسالة أم هاشم الصوتية</span></p>
+    </section>
+
+    <section class="sec sec--invite" id="invite">
+      <div class="card">
+        <p class="line">بسم الله الرحمن الرحيم</p>
+        <p class="line">بقلوبٍ تفيض فرحًا وسرورًا</p>
+        <p class="line">وبمشاعر يملؤها الحب والامتنان</p>
+        <p class="line">يسرّني دعوتكنّ لمشاركتي فرحة زفاف ابنتي الغالية</p>
+        <p class="name gold" data-ev="bride.name"></p>
+        <p class="on">على</p>
+        <p class="name gold" data-ev="groom.name"></p>
+        <p class="line">وذلك بمشيئة الله تعالى</p>
+        <p class="line">بحضوركنّ تكتمل فرحتنا وتزدان ليلتنا بجميل لقائكنّ</p>
+        <p class="sign-k">الداعية</p>
+        <p class="sign" data-ev="host.name"></p>
+      </div>
+    </section>
+
+    <section class="sec sec--names" id="names">
+      <div class="wreath">
+        <img class="wreath__img" src="./assets/flowers/wreath.webp" alt="" />
+        <div class="wreath__mono" id="mono-web" aria-hidden="true"></div>
+        <p class="wreath__name gold" data-ev="bride.name"></p>
+        <p class="wreath__and">و</p>
+        <p class="wreath__name gold" data-ev="groom.name"></p>
+      </div>
+    </section>
+
+    <section class="sec sec--date" id="date">
+      <h2 class="h2">موعد الفرح</h2>
+      <div class="date">
+        <p class="date__day">يوم <span data-ev="date.weekdayAr"></span></p>
+        <p class="date__hijri" data-ev="date.hijriAr"></p>
+        <p class="date__greg">الموافق <span data-ev="date.gregorianAr"></span></p>
+        <p class="date__en" dir="ltr" lang="en" data-ev="date.english"></p>
+      </div>
+      <button class="btn btn--gold" id="add-calendar">إضافة إلى التقويم</button>
+    </section>
+
+    <section class="sec sec--countdown" id="countdown" aria-live="polite">
+      <div class="arch-count">
+        <p class="arch-count__title" id="count-title">باقي على فرحتنا</p>
+        <div class="arch-count__grid" id="count-grid">
+          <div class="unit" data-u="d"><span class="num">٠</span><span class="lbl">يوم</span></div>
+          <div class="unit" data-u="h"><span class="num">٠</span><span class="lbl">ساعة</span></div>
+          <div class="unit" data-u="m"><span class="num">٠</span><span class="lbl">دقيقة</span></div>
+          <div class="unit" data-u="s"><span class="num">٠</span><span class="lbl">ثانية</span></div>
+        </div>
+        <p class="arch-count__done" id="count-done" hidden>تمّت فرحتنا بحضوركنّ</p>
+      </div>
+    </section>
+
+    <section class="sec sec--venue" id="venue">
+      <h2 class="h2">تفاصيل الحفل</h2>
+      <ol class="timeline">
+        <li class="tl-item" data-req="date.iso"><img src="./assets/icons/calendar.svg" alt="" class="tl-icon" /><div><p class="tl-k">التاريخ</p><p class="tl-v">يوم <span data-ev="date.weekdayAr"></span> <span data-ev="date.hijriAr"></span></p><p class="tl-s">الموافق <span data-ev="date.gregorianAr"></span></p></div></li>
+        <li class="tl-item" data-req="reception.timeAr"><img src="./assets/icons/clock.svg" alt="" class="tl-icon" /><div><p class="tl-k">موعد الاستقبال</p><p class="tl-v" data-ev="reception.timeAr"></p></div></li>
+        <li class="tl-item" data-req="venue.name"><img src="./assets/icons/pin.svg" alt="" class="tl-icon" /><div><p class="tl-k">المكان</p><p class="tl-v" data-ev="venue.name"></p><p class="tl-s" data-ev="venue.address"></p></div></li>
+      </ol>
+      <p class="pending" id="venue-pending">سيُعلَن عن مكان الحفل وموعد الاستقبال قريبًا بإذن الله</p>
+      <p class="note" data-req="instructions" data-ev="instructions"></p>
+      <div class="map" id="map" data-req="venue.lat" hidden></div>
+      <div class="dir" data-req="venue.lat">
+        <button class="btn btn--gold" id="directions" aria-expanded="false" aria-controls="dir-sheet">الحصول على الاتجاهات <small lang="en">Get Directions</small></button>
+        <div class="dir__sheet" id="dir-sheet" hidden>
+          <a class="dir__opt" id="dir-google" target="_blank" rel="noopener">خرائط Google</a>
+          <a class="dir__opt" id="dir-apple" target="_blank" rel="noopener">خرائط Apple</a>
+          <a class="dir__opt" id="dir-waze" target="_blank" rel="noopener">Waze</a>
+          <button class="dir__opt" id="dir-copy">نسخ الموقع</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--garden" id="garden">
+      <h2 class="h2">تبريكاتكنّ تزيد فرحتنا</h2>
+      <p class="hint">المسي زهرة لتتفتّح لكِ تهنئة</p>
+      <div class="garden" id="garden-flowers"></div>
+      <button class="btn btn--ghost" id="open-maker">اكتبي تهنئتكِ للعروسين</button>
+    </section>
+
+    <section class="sec sec--voice" id="voice">
+      <h2 class="h2">رسالة خاصة من أم هاشم</h2>
+      <button class="mini-env" id="voice-env" aria-label="استمعي إلى رسالة أم هاشم">
+        <span class="mini-env__flap" aria-hidden="true"></span>
+        <span class="mini-env__seal" aria-hidden="true" id="mono-seal"></span>
+      </button>
+      <div class="voice-list" role="group" aria-label="الرسائل الصوتية">
+        <button class="vchip" data-voice="voice-invitation">الدعوة</button>
+        <button class="vchip" data-voice="voice-message">رسالتها إلى عائشة</button>
+        <button class="vchip" data-voice="voice-intro">ذكرياتها</button>
+      </div>
+      <p class="voice-now" id="voice-now" aria-live="polite"></p>
+      <details class="transcript">
+        <summary>نص الرسائل الصوتية</summary>
+        <div id="transcript"></div>
+      </details>
+    </section>
+
+    <section class="sec sec--downloads" id="downloads">
+      <h2 class="h2">حفظ الدعوة</h2>
+      <div class="dl">
+        <a class="dl__item" href="./downloads/Mother-Invitation.pdf" download>نسخة PDF</a>
+        <a class="dl__item" href="./downloads/Mother-Invitation.png" download>صورة عالية الدقة</a>
+        <a class="dl__item" href="./downloads/Mother-Invitation-WhatsApp.png" download>صورة للجوال</a>
+      </div>
+    </section>
+
+    <section class="sec sec--closing" id="closing">
+      <img class="deco deco--bl tap-bloom" src="./assets/flowers/cluster-corner-c.webp" alt="" />
+      <img class="deco deco--br tap-bloom" src="./assets/flowers/cluster-corner-a.webp" alt="" />
+      <p class="closing__bless">من فرحة لفرحة يا رب</p>
+      <p class="closing__bless2">اللهم بارك لهما وبارك عليهما واجمع بينهما في خير</p>
+      <button class="hidden-jasmine" id="hidden-jasmine" aria-label="زهرة ياسمين"><img src="./assets/flowers/jasmine-full-2.webp" alt="" /></button>
+      <p class="hidden-msg" id="hidden-msg" hidden></p>
+      <button class="btn btn--gold" id="replay">شاهدي الحكاية من جديد</button>
+      <p class="sign">محبّتكم، <span data-ev="host.name"></span></p>
+      <details class="credits">
+        <summary>حقوق الأصوات والخطوط</summary>
+        <ul dir="ltr" lang="en">
+          <li>“Ululating” and “Applause” by Benboncan (freesound.org/s/62876, freesound.org/s/82387), <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>, edited (EQ, trimmed, layered)</li>
+          <li>“Ululation” by Akhbar El Yom TV via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener" target="_blank">CC BY 3.0</a>, excerpts edited</li>
+          <li>“Zaghrouta 3” by Slimane27 (freesound.org/s/687474), CC0</li>
+          <li>“Heartwarming” and “Eternal Hope” by Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>, excerpts edited</li>
+          <li>“Nostalgic Violins – Cinematic Calm Music” by humanoide9000 (freesound.org/s/744048), CC BY 4.0, excerpt edited</li>
+          <li>“Emotional Lil Orchestra” by luhenriking (freesound.org/s/435924), CC0</li>
+          <li>Oud solo, violin solo (Amin Chaachoo) and Arab ensemble recordings by xserra (freesound.org/s/182730, 182731, 186703), Orchestra Tetouan-Asmir, CC BY 4.0, excerpts edited (oud lowered one semitone)</li>
+          <li>Zaffa «لا إله إلا الله» performed by حسين الجسمي, opening excerpt, supplied by the family</li>
+          <li>Chimes, daff and foley: original, made for this invitation</li>
+          <li>Fonts: Aref Ruqaa, Amiri, Cormorant Garamond, SIL Open Font License 1.1</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <!-- blessing card modal -->
+  <dialog class="bless" id="bless-dialog" aria-labelledby="bless-text">
+    <div class="bless__paper"><p class="bless__text" id="bless-text"></p></div>
+    <form method="dialog"><button class="btn btn--ghost">إغلاق</button></form>
+  </dialog>
+
+  <!-- greeting card maker -->
+  <dialog class="maker" id="maker" aria-labelledby="maker-title">
+    <h2 id="maker-title" class="h2">اكتبي تهنئتكِ للعروسين</h2>
+    <p class="maker__note">تُصمَّم البطاقة على جهازكِ فقط، ولا تُرسَل إلى أي خادم.</p>
+    <label class="maker__label" for="maker-text">تهنئتكِ</label>
+    <textarea id="maker-text" maxlength="140" rows="3" placeholder="ألف مبروك يا عائشة…"></textarea>
+    <label class="maker__label" for="maker-name">اسمكِ (اختياري)</label>
+    <input id="maker-name" maxlength="40" />
+    <div class="maker__styles" role="radiogroup" aria-label="شكل البطاقة">
+      <button role="radio" aria-checked="true" data-style="0" class="mstyle"><img src="./assets/flowers/rose-blush-1.webp" alt="" />وردي</button>
+      <button role="radio" aria-checked="false" data-style="1" class="mstyle"><img src="./assets/flowers/jasmine-full-1.webp" alt="" />ياسمين</button>
+      <button role="radio" aria-checked="false" data-style="2" class="mstyle"><img src="./assets/flowers/sprig-olive-1.webp" alt="" />زيتون</button>
+    </div>
+    <canvas id="maker-canvas" width="1080" height="1350" aria-label="معاينة البطاقة"></canvas>
+    <div class="maker__actions">
+      <button class="btn btn--gold" id="maker-download">تحميل البطاقة</button>
+      <button class="btn btn--ghost" id="maker-share">مشاركة</button>
+      <button class="btn btn--ghost" id="maker-close">إغلاق</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <audio id="film-audio" preload="auto" playsinline></audio>
+  <audio id="voice-audio" preload="none" playsinline></audio>
+</body>
+</html>
